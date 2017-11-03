@@ -1,7 +1,7 @@
 * [Books-Articles]()
 * [Courses](https://github.com/antropoloops/research/wiki/Courses)
 * [Tutorials](https://github.com/antropoloops/research/wiki/Tutorials)
-* [Videos]()
+* [Videos](https://github.com/antropoloops/research/wiki/Videos)
 * [Tools]()
 * [APIs]()
 * [Libraries]()
