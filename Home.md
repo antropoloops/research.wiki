@@ -1,5 +1,5 @@
 * Books-Articles
-* Courses
+* [Courses](https://github.com/antropoloops/research/wiki/Courses)
 * Tutorials
 * Videos
 * Tools
