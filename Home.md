@@ -5,3 +5,4 @@
 * [Tools](https://github.com/antropoloops/research/wiki/Tools)
 * [Libraries](https://github.com/antropoloops/research/wiki/Libraries)
 * [APIs](https://github.com/antropoloops/research/wiki/APIs)
+* [Cool examples](https://github.com/antropoloops/research/wiki/Cool-examples)
