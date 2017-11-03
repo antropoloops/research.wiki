@@ -1,6 +1,6 @@
 * [Books-Articles]()
 * [Courses](https://github.com/antropoloops/research/wiki/Courses)
-* [Tutorials]()
+* [Tutorials](https://github.com/antropoloops/research/wiki/Tutorials)
 * [Videos]()
 * [Tools]()
 * [APIs]()
