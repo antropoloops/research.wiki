@@ -3,6 +3,4 @@
 * [Tutorials](https://github.com/antropoloops/research/wiki/Tutorials)
 * [Videos](https://github.com/antropoloops/research/wiki/Videos)
 * [Tools](https://github.com/antropoloops/research/wiki/Tools)
-* [APIs]()
-* [Libraries]()
-* [Tinkering]()
+* [Libraries](https://github.com/antropoloops/research/wiki/Libraries)
