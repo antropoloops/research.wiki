@@ -2,7 +2,7 @@
 * [Courses](https://github.com/antropoloops/research/wiki/Courses)
 * [Tutorials](https://github.com/antropoloops/research/wiki/Tutorials)
 * [Videos](https://github.com/antropoloops/research/wiki/Videos)
-* [Tools]()
+* [Tools](https://github.com/antropoloops/research/wiki/Tools)
 * [APIs]()
 * [Libraries]()
 * [Tinkering]()
