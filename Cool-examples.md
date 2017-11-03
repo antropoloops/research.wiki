@@ -1,1 +1,1 @@
-* [Musiclab](https://musiclab.chromeexperiments.com/Experiments)
+* [Chrome Musiclab](https://musiclab.chromeexperiments.com/Experiments)
